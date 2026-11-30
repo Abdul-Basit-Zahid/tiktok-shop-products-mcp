@@ -3,6 +3,7 @@
 [![smithery badge](https://smithery.ai/badge/tiktok-shop-products-mcp)](https://smithery.ai/server/tiktok-shop-products-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![MCP](https://img.shields.io/badge/MCP-1.6.0-green.svg)](https://modelcontextprotocol.io/)
+[![Live Visitors](https://komarev.com/ghpvc/?username=Abdul-Basit-Zahid-tiktok-shop-products-mcp&label=Live+Visitors&color=0e75b6&style=flat)](https://github.com/Abdul-Basit-Zahid/tiktok-shop-products-mcp)
 
 A Model Context Protocol (MCP) server that empowers AI assistants (**Claude Desktop**, **Cursor**, **Windsurf**, **Cline**) to search TikTok Shop products, track viral dropshipping winners, monitor bestseller sales velocity, and inspect live pricing data.
 
