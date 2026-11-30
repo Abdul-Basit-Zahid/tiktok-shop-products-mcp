@@ -1,7 +1,7 @@
 {
   "name": "tiktok-shop-products-mcp",
-  "version": "1.0.0",
-  "description": "Model Context Protocol (MCP) server for TikTok Shop product search, bestseller tracking, price monitoring, and viral trending dropshipping product discovery for Claude and Cursor.",
+  "version": "2.0.0",
+  "description": "Not working: TikTok Shop data is not available. Every tool returns an error and no data.",
   "type": "module",
   "bin": {
     "tiktok-shop-products-mcp": "./dist/index.js"
@@ -17,14 +17,7 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
-    "claude",
-    "cursor",
-    "tiktok-shop",
-    "tiktok",
-    "dropshipping",
-    "ecommerce",
-    "product-research",
-    "viral-products"
+    "not-working"
   ],
   "author": "Abdul-Basit-Zahid",
   "license": "MIT",
